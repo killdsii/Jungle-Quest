@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="10.364" height="16.7279" viewBox="0 0 10.364 16.7279" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow 1" filter="url(#filter0_g_0_28)">
+<path d="M7.36396 8.36396V9.36396H8.36396V8.36396V7.36396H7.36396V8.36396ZM9.07107 9.07107C9.46159 8.68054 9.46159 8.04738 9.07107 7.65685L2.70711 1.29289C2.31658 0.902369 1.68342 0.902369 1.29289 1.29289C0.902369 1.68342 0.902369 2.31658 1.29289 2.70711L6.94975 8.36396L1.29289 14.0208C0.902369 14.4113 0.902369 15.0445 1.29289 15.435C1.68342 15.8256 2.31658 15.8256 2.70711 15.435L9.07107 9.07107Z" fill="#879E81"/>
+</g>
+<defs>
+<filter id="filter0_g_0_28" x="0" y="0" width="10.364" height="16.7279" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.25 0.25" numOctaves="3" seed="4553" />
+<feDisplacementMap in="shape" scale="2" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_0_28">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4fae7">
+  <title>Jungle Quest — Pixel Forest Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Jacquarda+Bastarda+9&family=Micro+5&family=Share+Tech+Mono&family=Silkscreen:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="rough" x="-10%" y="-30%" width="120%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.25" numOctaves="3" seed="6613" />
+      <feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <header class="hero" id="home">
+    <div class="topbar">
+      <a class="wordmark" href="#home">Jungle Quest</a>
+      <nav aria-label="Primary navigation">
+        <a href="#play">Play</a>
+        <a href="#about">About</a>
+        <a href="#demo">Demo</a>
+        <details class="more-menu">
+          <summary>More <img src="assets/figma/arrow.svg" alt=""></summary>
+          <div class="more-options">
+            <a href="#how-to-play">How to play</a>
+            <a href="#screenshots">Screenshots</a>
+          </div>
+        </details>
+      </nav>
+      <img class="willow willow-top" src="assets/figma/willow-tree.png" alt="">
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/figma/hero-game.png"
+        alt="Pixel-art forest level with the Jungle Quest character, coins, rocks and gate">
+    </div>
+    <a class="hero-play" href="#play"><span>Play</span> Jungle Quest</a>
+  </header>
+
+  <main>
+    <section class="game-section" id="play" aria-labelledby="play-title">
+      <h1 id="play-title" class="sr-only">Play Jungle Quest</h1>
+      <div class="game-frame">
+        <div class="game-hud" aria-live="polite">
+          <span>JUNGLE QUEST</span>
+          <span id="chapter">THE GREENHOLLOW</span>
+          <span class="hud-stats">COINS <b id="coin-count">0</b> · LIVES <b id="life-count">3</b></span>
+        </div>
+        <canvas id="game" width="960" height="540" tabindex="0"
+          aria-label="Jungle Quest side-scrolling forest adventure game"></canvas>
+        <div class="start-overlay" id="start-overlay">
+          <button id="start-button" class="press-play" type="button">Press to play</button>
+          <span>Move with A/D or ←/→ · Jump with W, ↑, or Space · Land on dogs to stomp them</span>
+        </div>
+      </div>
+      <div class="game-actions">
+        <button id="restart-button" type="button">Restart</button>
+        <button id="shot-button" type="button">Save screenshot</button>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-to-play" aria-labelledby="how-title">
+      <img class="controls-art arrows-art" src="assets/figma/arrow-keys.png" alt="Pixel-art arrow keys">
+      <div class="how-copy">
+        <h2 id="how-title">How to play!</h2>
+        <h3>Controls</h3>
+        <p>Arrow keys = move around</p>
+        <p>W / Up / Space = jump</p>
+        <p>Land on dogs to stomp them</p>
+        <p>Collect coins and avoid terrain</p>
+      </div>
+      <img class="controls-art buttons-art" src="assets/figma/controller-buttons.png"
+        alt="Four-color pixel-art controller buttons">
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <img class="about-line" src="assets/figma/about-line.svg" alt="" aria-hidden="true">
+      <img class="willow willow-corner" src="assets/figma/willow-tree.png" alt="">
+      <h2 id="about-title">About</h2>
+      <div class="about-grid">
+        <p class="about-story">This game’s concept is a 2D adventure game where a player can explore a forest, collect
+          coins, and avoid obstacles along the way until they make their way to the finish point or end of the game.
+          Using the arrow keys on your keyboard, you can move throughout the forest. The goal is to collect as many
+          coins as possible and avoid obstacles such as rocks, trees, and roaming dogs. You must make it through the
+          forest without losing all their lives and reach the end.</p>
+        <div class="credits">
+          <h3>Credits -</h3>
+          <p>Made by Jared and Annabel, externals - Pixabay (OpenClipart-Vectors), Pinterest (LIXA, Nzaparolli,
+            Vecteezy, Víctor Martel, Jo), Google, itch.io (ToffeeCraft) and Vexels
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="media-section" id="demo" aria-labelledby="demo-title">
+      <img class="media-bg" src="assets/figma/media-background.png" alt="" aria-hidden="true">
+      <img class="willow willow-corner" src="assets/figma/willow-tree.png" alt="">
+      <h2 id="demo-title">Game Demo :P</h2>
+
+      <div class="media-grid" id="screenshots">
+        <figure class="media-card media-one">
+          <img src="assets/figma/hero-game.png" alt="Jungle Quest starting-area screenshot">
+          <figcaption>Image 1</figcaption>
+        </figure>
+        <figure class="media-card media-two">
+          <img src="assets/figma/game-image-2.png" alt="Jungle Quest trail-end screenshot">
+          <figcaption>Image 2</figcaption>
+        </figure>
+        <div class="media-card video-card">
+          <video id="demo-video" controls playsinline preload="metadata" poster="assets/figma/hero-game.png">
+            <source src="assets/Demo video final.mp4" type="video/mp4">
+          </video>
+          <div class="video-empty" id="video-empty" hidden>VIDEO</div>
+          <span class="video-label">VIDEO</span>
+        </div>
+      </div>
+
+      <div class="record-controls">
+        <button id="record-button" type="button">● <span>Record a new demo</span></button>
+        <p id="record-note">Start the game, then record a fresh playthrough directly from the canvas.</p>
+      </div>
+    </section>
+
+    <div class="gallery-canvases" aria-hidden="true">
+      <canvas id="shot-one" width="640" height="360"></canvas>
+      <canvas id="shot-two" width="640" height="360"></canvas>
+      <canvas id="shot-three" width="640" height="360"></canvas>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+
+</html>
